@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student CV</title>   
+    <link rel="stylesheet" href="static/css/studentcv.css">
+    <script src="static/js/studentcv.js" defer></script>
+  </head>
+
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm fs-5">
+    <div class="container-fluid">
+      <a class="navbar-brand navbar-name link-dark" href="#home">Jamie Baker</a>
+      <div class="navbar-nav flex-row flex-wrap gap-1 ms-auto">
+        <a class="nav-link link-dark" href="#about">About Me</a>
+        <a class="nav-link link-dark" href="#education">Education</a>
+        <a class="nav-link link-dark" href="#projects">Projects</a>
+        <a class="nav-link link-dark" href="#experience">Experience</a>
+        <a class="nav-link link-dark" href="#skills">Skills</a>
+        <a class="nav-link link-dark" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="d-flex flex-column align-items-center justify-content-center text-center">
+      <img class="home-image" src="static/img/Home%20Image.jpg" alt="Profile"> <!-- Would use image of my face in actual page-->
+      <div class="home-intro">
+        <h1>Jamie Baker</h1>
+        <p>Professional Software Developer</p>
+      </div>
+    </section>
+    <section id="about" class="about-section">
+      <div class="about-container container">
+        <h1 class="reveal section-header">About Me</h1>
+        <div class="about-grid row g-4 align-items-center">
+          <div class="about-profile reveal col-md-5">
+            <img src="static/img/About%20Me%20Image.jpg" alt="Portrait">
+            <div class="about-profile-details">
+              <span>- Living in Dublin, Ireland.</span>
+              <span>- Always looking to work hard.</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal col-md-7">
+            <p class="about-lead"> <!-- Placeholder field for a summary on details like where I grew up and why I took an interest in computers -->
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque
+              habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+            </p>
+            <p> <!-- Expanding on how I got to where I am  -->
+              Integer facilisis, sem vitae dignissim tincidunt, nibh libero placerat
+              lacus, non volutpat urna sapien at erat. Curabitur posuere mauris sit amet
+              purus commodo, eget feugiat erat condimentum.
+            </p>
+
+            <div class="about-info">
+              <div class="about-info-item">
+                <span class="about-label">Name</span>
+                <strong>Jamie Baker</strong>
+              </div>
+              <div class="about-info-item">
+                <span class="about-label">Role</span>
+                <strong>Software Developer</strong>
+              </div>
+              <div class="about-info-item">
+                <span class="about-label">Age</span>
+                <strong>21</strong>
+              </div>
+              <div class="about-info-item">
+                <span class="about-label">Interests</span>
+                <strong>Design and Technology</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+    <section id="education" class="education-section">
+      <div class="education-container container">
+        <h1 class="reveal section-header">Education</h1>
+        <div class="education-grid row g-4">
+          <div class="education-box reveal card col-md-6">
+            <span class="education-label badge bg-light text-secondary align-self-center">College Attended</span>
+            <strong>TU Dublin Tallaght</strong>
+          </div>
+          <div class="education-box reveal card col-md-6">
+            <span class="education-label badge bg-light text-secondary align-self-center">Course</span>
+            <strong>Computing with Software Development</strong>
+          </div>
+        </div>
+        <div class="education-years reveal row g-4 mt-4">
+          <div class="year-options row row-cols-2 row-cols-md-1 g-2 col-12 col-md-4" role="tablist" aria-label="Course year">
+            <button class="year-tab btn btn-outline-secondary col active" type="button" role="tab" aria-selected="true" aria-controls="year-subjects" data-year="1">Year 1</button>
+            <button class="year-tab btn btn-outline-secondary col" type="button" role="tab" aria-selected="false" aria-controls="year-subjects" data-year="2">Year 2</button>
+            <button class="year-tab btn btn-outline-secondary col" type="button" role="tab" aria-selected="false" aria-controls="year-subjects" data-year="3">Year 3</button>
+            <button class="year-tab btn btn-outline-secondary col" type="button" role="tab" aria-selected="false" aria-controls="year-subjects" data-year="4">Year 4</button>
+          </div>
+          <div class="subject-box card col-md-8" id="year-subjects" role="tabpanel" aria-live="polite">
+            <h2 class="card-title" id="subject-year-title">Year 1 Subjects</h2>
+            <ul class="list-group list-group-flush row row-cols-1 row-cols-sm-2 g-2" id="subject-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="projects-section">
+      <div class="projects-container container">
+        <h1 class="reveal section-header">Projects</h1>
+        <div class="projects-grid row g-4">
+          <article class="project-card reveal card h-100 col-md-6">
+            <img class="project-image" src="static/img/Project%201%20Image.png" alt="Project 1 preview">
+            <h2>Project 1</h2>
+            <div class="project-detail">
+              <h3>Technologies Used</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="project-detail">
+              <h3>Contribution</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer facilisis, sem vitae dignissim tincidunt.</p>
+            </div>
+          </article>
+          <article class="project-card reveal card h-100 col-md-6">
+            <img class="project-image" src="static/img/Project%202%20Image.avif" alt="Project 2 preview">
+            <h2>Project 2</h2>
+            <div class="project-detail">
+              <h3>Technologies Used</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="project-detail">
+              <h3>Contribution</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer facilisis, sem vitae dignissim tincidunt.</p>
+            </div>
+          </article>
+          <article class="project-card reveal card h-100 col-md-6">
+            <img class="project-image" src="static/img/Project%203%20Image.webp" alt="Project 3 preview">
+            <h2>Project 3</h2>
+            <div class="project-detail">
+              <h3>Technologies Used</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="project-detail">
+              <h3>Contribution</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer facilisis, sem vitae dignissim tincidunt.</p>
+            </div>
+          </article>
+          <article class="project-card reveal card h-100 col-md-6">
+            <img class="project-image" src="static/img/Project%204%20Image.avif" alt="Project 4 preview">
+            <h2>Project 4</h2>
+            <div class="project-detail">
+              <h3>Technologies Used</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="project-detail">
+              <h3>Contribution</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer facilisis, sem vitae dignissim tincidunt.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="experience-section">
+      <div class="experience-container container">
+        <h1 class="reveal section-header">Experience</h1>
+        <div class="experience-grid row g-4">
+          <article class="experience-box reveal card h-100 col-md-6">
+            <h2>Education</h2>
+            <ul>
+              <li>Example 1</li>
+              <li>Example 2</li>
+              <li>Example 3</li>
+              <li>Example 4</li>
+            </ul>
+          </article>
+          <article class="experience-box reveal card h-100 col-md-6">
+            <h2>Work</h2>
+            <ul>
+              <li>Job 1</li>
+              <li>Job 2</li>
+              <li>Job 3</li>
+              <li>Job 4</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="skills-section">
+      <div class="skills-container container">
+        <h1 class="reveal section-header">Skills</h1>
+        <div class="skills-list reveal vstack gap-3">
+          <details class="skill-box" open>
+            <summary>Skill 1</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+          </details>
+          <details class="skill-box">
+            <summary>Skill 2</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer facilisis, sem vitae dignissim tincidunt, nibh libero placerat lacus.</p>
+          </details>
+          <details class="skill-box">
+            <summary>Skill 3</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur posuere mauris sit amet purus commodo, eget feugiat erat condimentum.</p>
+          </details>
+          <details class="skill-box">
+            <summary>Skill 4</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel lorem eget risus tempor posuere nec sed mauris.</p>
+          </details>
+          <details class="skill-box">
+            <summary>Skill 5</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Suspendisse potenti. Vivamus euismod nisi vitae urna posuere.</p>
+          </details>
+          <details class="skill-box">
+            <summary>Skill 6</summary>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam erat volutpat. Maecenas varius, metus vel luctus consequat.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact-section">
+      <div class="contact-container container">
+        <h1 class="reveal section-header">Contact Me</h1>
+        <div class="email-box reveal card">
+          <label for="professional-email">Professional Email</label>
+          <p>X00212833@mytudublin.ie</p>
+        </div>
+        <div class="social-links row g-3">
+          <a class="social-link reveal col-12 col-md-6" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+            <img src="static/img/Facebook%20Logo.png" alt="Facebook">
+            <span>jamie.baker123</span>
+          </a>
+          <a class="social-link reveal col-12 col-md-6" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+            <img src="static/img/Instagram%20Logo.png" alt="Instagram">
+            <span>@jamie.baker</span>
+          </a>
+          <a class="social-link reveal col-12 col-md-6" href="https://x.com/" target="_blank" rel="noopener noreferrer">
+            <img src="static/img/Twitter%20Logo.webp" alt="Twitter">
+            <span>@JamieBaker</span>
+          </a>
+          <a class="social-link reveal col-12 col-md-6" href="https://ie.linkedin.com/" target="_blank" rel="noopener noreferrer">
+            <img src="static/img/LinkedIn%20Logo.webp" alt="LinkedIn">
+            <span>Jamie Baker</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  </body>
+</html>
